@@ -1,0 +1,7 @@
+# Личные переписки
+*.csv
+!example.csv
+*.xlsx
+chat_report.html
+__pycache__/
+.ipynb_checkpoints/
